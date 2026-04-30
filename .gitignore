@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Javascript/Web
+node_modules/
+dist/
+
+# Large Files/Models
+*.tar.gz
+*.whl
+
+# Local Data
+data/temp/
+data/crops/
